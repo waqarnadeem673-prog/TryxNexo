@@ -9,7 +9,7 @@ import { Sphere, MeshDistortMaterial } from '@react-three/drei'
 import { useYouTubeStats } from '@/hooks/useYouTubeStats'
 
 function HolographicSphere() {
-  const meshRef = useRef<any>()
+  const meshRef = useRef<any>(null)
 
   useFrame(() => {
     if (meshRef.current) {
